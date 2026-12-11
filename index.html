@@ -13,7 +13,7 @@
 <style>
 @font-face{font-family:"Manrope";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/manrope-latin.woff2) format("woff2")}
 @font-face{font-family:"Space Grotesk";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/space-grotesk-latin.woff2) format("woff2")}
-:root{--fg:#3b3f45;--mut:#6b7076;--line:#e3e5e8;--tint:#f6f7f8}
+:root{--fg:#3b3f45;--mut:#6b7076;--line:#e3e5e8;--tint:#fafbfb}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;padding:56px 24px;background:#fff;color:var(--fg);font-family:Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .wrap{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
@@ -24,10 +24,24 @@ h1 span{font-size:.42em;font-weight:400;letter-spacing:0;color:var(--mut)}
 h2{font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--fg);margin:0}
 section{border-top:1px solid var(--line);padding-top:28px}
 .card{border:1px solid var(--line);border-radius:8px;padding:24px;margin-top:18px;background:var(--tint)}
-.cardhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px}
+.cardhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
 h3{font-family:"Space Grotesk",Manrope,system-ui,sans-serif;font-weight:500;font-size:22px;margin:0}
-.badge{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);background:#fff}
-.body{color:var(--mut);line-height:1.65;font-size:14px;margin:12px 0 0}
+.title{display:flex;align-items:center;gap:14px}
+.icon{width:44px;height:44px;display:block}
+.new{border-radius:999px;padding:6px 13px;font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#1c1c1e;background:#fad4e4}
+.lead{color:var(--mut);line-height:1.65;font-size:15px;margin:10px 0 0}
+.shot{width:380px;max-width:100%;height:auto;display:block;margin:24px auto 0}
+.get{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:24px}
+.store{display:inline-block;border:0;padding:0;line-height:0}
+.store img{height:48px;width:auto;display:block}
+.store:hover{opacity:.8}
+.only{font-size:12px;line-height:1.6;color:var(--mut);margin:0}
+.why{border-top:1px solid var(--line);margin-top:28px;padding-top:22px}
+.points{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.points li{font-size:14px;line-height:1.65;color:var(--mut)}
+.points strong{display:block;color:var(--fg);font-weight:600;margin-bottom:4px}
+@media (max-width:700px){.points{grid-template-columns:1fr;gap:16px}}
+.note{font-size:12px;line-height:1.6;color:var(--mut);margin:16px 0 0}
 a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--fg);padding-bottom:2px}
 a:hover{color:var(--mut);border-bottom-color:var(--mut)}
 footer{border-top:1px solid var(--line);padding-top:22px;font-size:12px;line-height:1.7;color:var(--mut)}
@@ -47,8 +61,21 @@ footer .links{margin-top:14px}
 <section>
 <h2>Our apps</h2>
 <div class="card">
-<div class="cardhead"><h3>Skin History</h3><span class="badge">Coming soon</span></div>
-<p class="body">An iOS app for keeping track of your skin over time. More details will appear here when it launches on the App Store.</p>
+<div class="cardhead"><div class="title"><img class="icon" src="skin-history-icon.png" alt="" width="92" height="92"><h3>Skin History</h3></div><span class="new">Just launched</span></div>
+<p class="lead">An app for recording the marks on your skin over time.</p>
+<img class="shot" src="skin-history-screens.png" alt="Two App Store screenshots of Skin History. The first says &ldquo;Your skin, your record. No subscription. No ads. No account. Just your photos, in your hands.&rdquo; above the body map from the front. The second says &ldquo;Record the marks on your skin&rdquo; above the body map from the back, with marks placed on it." width="760" height="751">
+<div class="get">
+<a class="store" href="https://apps.apple.com/app/skin-history/id6839706738"><img src="app-store-badge.svg" alt="Download Skin History on the App Store" width="144" height="48"></a>
+<p class="only">Available for iPhone only, for now.</p>
+</div>
+<div class="why">
+<ul class="points">
+<li><strong>It records, it doesn't judge.</strong>The app never says whether a mark is safe or concerning. That's for you and a healthcare professional.</li>
+<li><strong>Your records stay with you.</strong>No account, no ads and no tracking. We never see what you enter, and we hold no copy of it.</li>
+<li><strong>Nothing held back.</strong>Upgrades are one-time purchases, not subscriptions. You can always view, share and back up what you've recorded.</li>
+</ul>
+<p class="note">Skin History is a personal record of photographs and measurements, not a medical assessment.</p>
+</div>
 </div>
 </section>
 <footer>
