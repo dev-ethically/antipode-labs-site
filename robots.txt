@@ -1,0 +1,6 @@
+# All crawlers may read the whole site, including search engines and AI
+# crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended).
+User-agent: *
+Allow: /
+
+Sitemap: https://antipode-labs.online/sitemap.xml
